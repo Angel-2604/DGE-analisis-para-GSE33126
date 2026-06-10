@@ -1,0 +1,46 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio
+.Rproj.user/
+
+# Bioconductor / GEO
+*.Rcheck
+
+# Resultados
+results/
+*.csv
+*.tsv
+*.xlsx
+
+# Figuras
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# Cache
+cache/
+tmp/
+temp/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Entornos
+renv/library/
+renv/staging/
+
+# VSCode
+.vscode/
+
+# Archivos comprimidos
+*.zip
+*.tar.gz
